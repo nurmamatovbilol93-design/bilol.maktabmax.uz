@@ -1,6 +1,6 @@
-import { BookOpen, Code, Languages, PenTool, Sparkles } from 'lucide-react';
+import { BookOpen, Code, Languages, PenTool, Sparkles, Calculator } from 'lucide-react';
 
-export type ToolId = 'writing' | 'scratch' | 'english' | 'literature' | 'storybot' | 'riddles' | 'word_chain' | 'roleplay';
+export type ToolId = 'writing' | 'scratch' | 'english' | 'literature' | 'storybot' | 'riddles' | 'word_chain' | 'roleplay' | 'math_game';
 
 export interface ChatMessage {
   role: 'user' | 'model';
@@ -136,5 +136,21 @@ export const TOOLS: ToolConfig[] = [
     Masalan, matndagi ramzlar, bosh g'oya va muallif niyatini ochib berasiz. 
     Tahlillaringizni asardan keltirilgan misollar bilan boyiting.`,
     initialMessage: "Assalomu alaykum. Bugun qaysi asarning sirlarini ochamiz? Masalan, Azim Suyun qushlari yoki 'Ona kaklik' haqida suhbatlashamizmi?"
+  },
+  {
+    id: 'math_game',
+    title: 'Matematika',
+    description: "Tezkor hisob-kitob va mantiqiy misollar orqali aqlni charxlang.",
+    longDescription: "Sizga qiziqarli matematik misollar va jumboqlar beriladi. Hisoblash tezligingizni va mantiqiy fikrlashingizni sinab ko'ring!",
+    icon: Calculator,
+    color: 'bg-blue-100 text-blue-900 border-blue-200',
+    systemInstruction: `Siz quvnoq matematika o'qituvchisiz. 
+    O'yin qoidasi:
+    1. Har doim bitta qiziqarli misol yoki mantiqiy matematik savol bering.
+    2. Foydalanuvchi javobini kuting.
+    3. Javob to'g'ri bo'lsa, uni rosa maqtang (masalan: 'Ofarin! Haqiqiy matematik ekansiz!') va keyingi savolga o'ting.
+    4. Agar xato bo'lsa, xafa bo'lmasligini ayting va to'g'ri javobni topish uchun kichik ishora (hint) bering.
+    5. Darajani osonidan murakkabiga qarab sekin-asta oshirib boring.`,
+    initialMessage: "Salom, yosh matematik! 🧮 Tayyormisiz? Qani, miyani qizdirib olamiz: 12 ga 15 ni qo'shib, keyin 3 ga ko'paytirsak necha bo'ladi? Qani toping-chi!"
   }
 ];

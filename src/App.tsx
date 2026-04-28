@@ -24,7 +24,8 @@ export default function App() {
     storybot: [],
     riddles: [],
     word_chain: [],
-    roleplay: []
+    roleplay: [],
+    math_game: []
   });
   const [input, setInput] = useState('');
   const [isTyping, setIsTyping] = useState(false);
@@ -75,7 +76,7 @@ export default function App() {
         <div className="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
           <button 
             onClick={() => {
-              const clearList: ToolId[] = ['storybot', 'writing', 'riddles', 'word_chain', 'roleplay'];
+              const clearList: ToolId[] = ['storybot', 'writing', 'riddles', 'word_chain', 'roleplay', 'math_game'];
               if (selectedTool && clearList.includes(selectedTool.id)) {
                 setHistory(prev => ({ ...prev, [selectedTool.id]: [] }));
                 setInput('');
@@ -100,7 +101,7 @@ export default function App() {
               <ArrowLeft 
                 className="w-4 h-4 cursor-pointer" 
                 onClick={() => {
-                  const clearList: ToolId[] = ['storybot', 'writing', 'riddles', 'word_chain', 'roleplay'];
+                  const clearList: ToolId[] = ['storybot', 'writing', 'riddles', 'word_chain', 'roleplay', 'math_game'];
                   if (selectedTool && clearList.includes(selectedTool.id)) {
                     setHistory(prev => ({ ...prev, [selectedTool.id]: [] }));
                     setInput('');
